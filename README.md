@@ -87,7 +87,56 @@ Configured and tested a custom employee account access request form through the 
 
 ## Project Evidence
 
-Configuration screenshots and simulated incident reports are organized into dedicated repository folders.
+## 📸 Project Evidence & Technical Documentation
+
+This section provides visual evidence of the configuration,
+administration, and testing performed in my Jira Service
+Management Enterprise IT Support Lab.
+
+### 1. IT Service Desk Configuration
+
+- [Help Desk Ticket Creation](screenshots/01_Help_Desk_Ticket_Creation.png)
+- [Custom Account Access Request Form](screenshots/05_Account_Access_Request_Form.png)
+- [Employee Customer Portal Testing](screenshots/06_Account_Access_Portal_Test.png)
+
+### 2. Incident Lifecycle Management
+
+- [Ticket Assignment and Status Management](screenshots/02_Ticket_Assigned_In_Progress.png)
+- [Internal Troubleshooting Documentation](screenshots/03_Ticket_Troubleshooting_Notes.png)
+- [Ticket Resolution](screenshots/04_Ticket_Resolved.png)
+
+### 3. Authentication Troubleshooting & Escalation
+
+- [Windows Account Lockout Investigation](screenshots/07_Account_Lockout_Investigation.png)
+- [Tier 2 Escalation Documentation](screenshots/08_Account_Lockout_Escalation.png)
+- [Tier 2 Escalation Queue](screenshots/09_TIER_2_ESCULATION_QUEUE.png)
+
+### 4. Service Level Agreement (SLA) Administration
+
+- [First Response SLA Configuration](screenshots/10_SLA_First_Response_Configuration.png)
+- [Time to Resolution SLA Targets](screenshots/11_SLA_Resolution_Targets.png)
+
+### 5. Technical Troubleshooting Simulations
+
+- [Network Connectivity and DNS Troubleshooting](screenshots/12_Network_Troubleshooting_Investigation.png)
+- [Microsoft Outlook Troubleshooting](screenshots/13_Outlook_Troubleshooting.png)
+
+### 6. Jira Configuration Documentation
+
+- [Jira Service Management Configuration](configuration/README.md)
+
+### 7. Technical Incident Reports
+
+- [Windows Password Reset](incident-reports/01-Windows-Password-Reset.md)
+- [Account Lockout and Tier 2 Escalation](incident-reports/02-Account-Lockout-Tier2-Escalation.md)
+- [Network and DNS Troubleshooting](incident-reports/03-Network-DNS-Troubleshooting.md)
+- [Microsoft Outlook Troubleshooting](incident-reports/04-Microsoft-Outlook-Troubleshooting.md)
+
+---
+
+**Project Disclaimer:** This is an independent educational
+IT support lab. Technical troubleshooting scenarios were
+simulated using fictional employee information.
 
 ## Lessons Learned
 
